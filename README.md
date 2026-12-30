@@ -10,10 +10,9 @@ Cannon is a State Machine implementation for Smalltalk.
 [![Markdown Lint](https://github.com/ba-st/Cannon/actions/workflows/markdown-lint.yml/badge.svg)](https://github.com/ba-st/Cannon/actions/workflows/markdown-lint.yml)
 
 [![GitHub release](https://img.shields.io/github/release/ba-st/Cannon.svg)](https://github.com/ba-st/Cannon/releases/latest)
-[![Pharo 10](https://img.shields.io/badge/Pharo-10-informational)](https://pharo.org)
-[![Pharo 11](https://img.shields.io/badge/Pharo-11-informational)](https://pharo.org)
 [![Pharo 12](https://img.shields.io/badge/Pharo-12-informational)](https://pharo.org)
 [![Pharo 13](https://img.shields.io/badge/Pharo-13-informational)](https://pharo.org)
+[![Pharo 14](https://img.shields.io/badge/Pharo-14-informational)](https://pharo.org)
 
 > *Name origin*: Astronomer [Annie Jump Cannon](https://en.wikipedia.org/wiki/Annie_Jump_Cannon).
 > A cool surname from a celebrity in astronomy, since Cannon works best when
